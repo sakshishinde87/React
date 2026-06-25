@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Map Method 
+
+            const names = [
+                "Aarav Sharma",
+                "Priya Patil",
+                "Rohan Deshmukh",
+                "Sneha Kulkarni",
+                "Aditya Joshi"
+                ];
+
+            const formattedNames = names.map(function(name,index){
+                return name.toUpperCase();
+
+            })
+            console.log(formattedNames);
+
+            const users = [
+                {
+                    name: "Aarav Sharma",
+                    email: "aarav.sharma@gmail.com",
+                    isActive: true,
+                },
+                {
+                    name: "Priya Patil",
+                    email: "priya.patil@gmail.com",
+                    isActive: false,
+                },
+                {
+                    name: "Rohan Deshmukh",
+                    email: "rohan.deshmukh@gmail.com",
+                    isActive: true,
+                },
+                {
+                    name: "Sneha Kulkarni",
+                    email: "sneha.kulkarni@gmail.com",
+                    isActive: true,
+                },
+                {
+                    name: "Aditya Joshi",
+                    email: "aditya.joshi@gmail.com",
+                    isActive: false,
+                },
+                ];
+
+            const formatedUsers = users.map(function(user){
+                return user;
+            })
+
+            console.log(formatedUsers);
+
+           //with forEach method 
+
+            const usersName = [];
+
+            users.forEach(function(user){
+                usersName.push(user.name);
+            })
+            console.log(usersName);
+
+            //to reduce efforts of developer map methond is used
+            //reduces syntax
+
+
+            const usersName2 = users.map(function(user){
+                return user.name;
+            })
+
+            console.log(usersName2);
+
+            const initial = users.map(function(user2){
+                return user2.name[0];
+            })
+
+            console.log(initial);
+    </script>
+</body>
+</html>

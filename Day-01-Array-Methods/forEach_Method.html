@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const watches = [
+            {
+                id: 1,
+                brand: "Titan",
+                model: "Neo",
+                price: 3500,
+                color: "Black",
+                inStock: true
+            },
+            {
+                id: 2,
+                brand: "Fastrack",
+                model: "Reflex",
+                price: 4500,
+                color: "Blue",
+                inStock: true
+            },
+            {
+                id: 3,
+                brand: "Casio",
+                model: "Vintage",
+                price: 2800,
+                color: "Silver",
+                inStock: false
+            },
+            {
+                id: 4,
+                brand: "Noise",
+                model: "ColorFit",
+                price: 5500,
+                color: "Grey",
+                inStock: true
+            },
+            {
+                id: 5,
+                brand: "Fire-Boltt",
+                model: "Ninja",
+                price: 3999,
+                color: "Black",
+                inStock: false
+            }
+            ];
+
+            watches.forEach(function(watches,index){
+                console.log(watches,index);
+            })
+
+            watches.forEach(function(watches,index){
+                console.log(watches.brand,index);
+            })
+
+
+            const randomNumberArray = [45,85,23,95,37];
+
+            randomNumberArray.forEach(function(randomNum){
+                console.log(randomNum);
+            })
+            randomNumberArray.forEach(function(randomNum){
+                console.log(randomNumberArray[0]);
+            })
+
+    </script>
+    
+</body>
+</html>

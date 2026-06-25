@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const products = [
+                {
+                    id: 1,
+                    name: "Wireless Mouse",
+                    category: "Electronics",
+                    price: 799,
+                    stock: 25,
+                    isAvailable: true,
+                },
+                {
+                    id: 2,
+                    name: "Bluetooth Headphones",
+                    category: "Electronics",
+                    price: 2499,
+                    stock: 12,
+                    isAvailable: true,
+                },
+                {
+                    id: 3,
+                    name: "Running Shoes",
+                    category: "Footwear",
+                    price: 3499,
+                    stock: 0,
+                    isAvailable: false,
+                },
+                {
+                    id: 4,
+                    name: "Water Bottle",
+                    category: "Home & Kitchen",
+                    price: 399,
+                    stock: 50,
+                    isAvailable: true,
+                },
+                {
+                    id: 5,
+                    name: "Laptop Backpack",
+                    category: "Bags",
+                    price: 1599,
+                    stock: 8,
+                    isAvailable: true,
+                },
+                ];
+
+            const productInfo = products.find(function(product){
+                return product.name ==="Water Bottle";
+            })
+
+            console.log(productInfo);
+    </script>
+</body>
+</html>
